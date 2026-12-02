@@ -1,65 +1,64 @@
-2026-12-01 14:33:39,811 - INFO - Creating directory: Config/npvt
-2026-12-01 14:33:39,811 - DEBUG - Using selector: EpollSelector
-2026-12-01 14:33:39,812 - INFO - Starting config+proxy collection process
-2026-12-01 14:33:39,812 - INFO - Loaded 8 channels from telegram_channels.json
-2026-12-01 14:33:39,812 - INFO - Connecting to 149.154.167.91:443/TcpFull...
-2026-12-01 14:33:39,812 - DEBUG - Connection attempt 1...
-2026-12-01 14:33:39,936 - DEBUG - Connection success!
-2026-12-01 14:33:39,936 - DEBUG - Starting send loop
-2026-12-01 14:33:39,936 - DEBUG - Starting receive loop
-2026-12-01 14:33:39,936 - INFO - Connection to 149.154.167.91:443/TcpFull complete!
-2026-12-01 14:33:39,936 - DEBUG - Waiting for messages to send...
-2026-12-01 14:33:39,936 - DEBUG - Assigned msg_id = 7714343746532123732 to InvokeWithLayerRequest (73bd76299540)
-2026-12-01 14:33:39,936 - DEBUG - Encrypting 1 message(s) in 80 bytes for sending
-2026-12-01 14:33:39,936 - DEBUG - Encrypted messages put in a queue to be sent
-2026-12-01 14:33:39,936 - DEBUG - Waiting for messages to send...
-2026-12-01 14:33:39,936 - DEBUG - Receiving items from the network...
-2026-12-01 14:33:40,060 - DEBUG - Updated time offset (old offset 0, bad 7714343747323203852, good 7714343747057727489, new -1)
-2026-12-01 14:33:40,060 - DEBUG - Handling bad salt for message 7714343746532123732
-2026-12-01 14:33:40,060 - DEBUG - 1 message(s) will be resent
-2026-12-01 14:33:40,060 - DEBUG - Receiving items from the network...
-2026-12-01 14:33:40,060 - DEBUG - Assigned msg_id = 7714343743029255080 to InvokeWithLayerRequest (73bd76299540)
-2026-12-01 14:33:40,060 - DEBUG - Encrypting 1 message(s) in 80 bytes for sending
-2026-12-01 14:33:40,060 - DEBUG - Encrypted messages put in a queue to be sent
-2026-12-01 14:33:40,061 - DEBUG - Waiting for messages to send...
-2026-12-01 14:33:40,061 - DEBUG - Assigned msg_id = 7714343743029822516 to MsgsAck (73bd7661a9b0)
-2026-12-01 14:33:40,061 - DEBUG - Encrypting 1 message(s) in 36 bytes for sending
-2026-12-01 14:33:40,061 - DEBUG - Encrypted messages put in a queue to be sent
-2026-12-01 14:33:40,061 - DEBUG - Waiting for messages to send...
-2026-12-01 14:33:40,187 - DEBUG - Handling container
-2026-12-01 14:33:40,187 - DEBUG - Handling new session created
-2026-12-01 14:33:40,187 - DEBUG - Handling acknowledge for [7714343743029255080]
-2026-12-01 14:33:40,187 - DEBUG - Receiving items from the network...
-2026-12-01 14:33:40,241 - DEBUG - Handling RPC result for message 7714343743029255080
-2026-12-01 14:33:40,241 - DEBUG - Receiving items from the network...
-2026-12-01 14:33:40,241 - DEBUG - Assigned msg_id = 7714343743752352880 to GetUsersRequest (73bd76299d50)
-2026-12-01 14:33:40,241 - DEBUG - Encrypting 1 message(s) in 32 bytes for sending
-2026-12-01 14:33:40,241 - DEBUG - Encrypted messages put in a queue to be sent
-2026-12-01 14:33:40,241 - DEBUG - Waiting for messages to send...
-2026-12-01 14:33:40,241 - DEBUG - Assigned msg_id = 7714343743752940344 to MsgsAck (73bd76299fc0)
-2026-12-01 14:33:40,241 - DEBUG - Encrypting 1 message(s) in 60 bytes for sending
-2026-12-01 14:33:40,241 - DEBUG - Encrypted messages put in a queue to be sent
-2026-12-01 14:33:40,241 - DEBUG - Waiting for messages to send...
-2026-12-01 14:33:40,375 - DEBUG - Handling RPC result for message 7714343743752352880
-2026-12-01 14:33:40,375 - DEBUG - Receiving items from the network...
-2026-12-01 14:33:40,375 - DEBUG - Assigned msg_id = 7714343744289209532 to MsgsAck (73bd76299db0)
-2026-12-01 14:33:40,375 - DEBUG - Encrypting 1 message(s) in 36 bytes for sending
-2026-12-01 14:33:40,375 - DEBUG - Encrypted messages put in a queue to be sent
-2026-12-01 14:33:40,375 - DEBUG - Waiting for messages to send...
-2026-12-01 14:33:40,376 - DEBUG - Assigned msg_id = 7714343744289769336 to MsgsAck (73bd762998a0)
-2026-12-01 14:33:40,376 - DEBUG - Encrypting 1 message(s) in 36 bytes for sending
-2026-12-01 14:33:40,376 - DEBUG - Encrypted messages put in a queue to be sent
-2026-12-01 14:33:40,376 - DEBUG - Waiting for messages to send...
-2026-12-01 14:33:40,376 - DEBUG - Assigned msg_id = 7714343744291333364 to GetUsersRequest (73bd76299c30)
-2026-12-01 14:33:40,376 - DEBUG - Encrypting 1 message(s) in 32 bytes for sending
-2026-12-01 14:33:40,376 - DEBUG - Encrypted messages put in a queue to be sent
-2026-12-01 14:33:40,376 - DEBUG - Waiting for messages to send...
-2026-12-01 14:33:40,510 - DEBUG - Handling RPC result for message 7714343744291333364
-2026-12-01 14:33:40,510 - DEBUG - Receiving items from the network...
-2026-12-01 14:33:40,510 - DEBUG - Assigned msg_id = 7714343744829068348 to MsgsAck (73bd76299f00)
-2026-12-01 14:33:40,510 - DEBUG - Encrypting 1 message(s) in 36 bytes for sending
-2026-12-01 14:33:40,510 - DEBUG - Encrypted messages put in a queue to be sent
-2026-12-01 14:33:40,510 - DEBUG - Waiting for messages to send...
-2026-12-01 14:33:40,510 - DEBUG - Assigned msg_id = 7714343744829586196 to MsgsAck (73bd76299ba0)
-2026-12-01 14:33:40,510 - DEBUG - Encrypting 1 message(s) in 36 bytes for sending
-2026-12-01 14:33:40,511 - ERROR - Error in main loop: EOF when reading a line
+2026-12-02 12:52:43,659 - INFO - Creating directory: Config/npvt
+2026-12-02 12:52:43,659 - DEBUG - Using selector: EpollSelector
+2026-12-02 12:52:43,659 - INFO - Starting config+proxy collection process
+2026-12-02 12:52:43,659 - INFO - Loaded 8 channels from telegram_channels.json
+2026-12-02 12:52:43,660 - INFO - Connecting to 149.154.167.91:443/TcpFull...
+2026-12-02 12:52:43,660 - DEBUG - Connection attempt 1...
+2026-12-02 12:52:43,770 - DEBUG - Connection success!
+2026-12-02 12:52:43,770 - DEBUG - Starting send loop
+2026-12-02 12:52:43,770 - DEBUG - Starting receive loop
+2026-12-02 12:52:43,770 - INFO - Connection to 149.154.167.91:443/TcpFull complete!
+2026-12-02 12:52:43,771 - DEBUG - Waiting for messages to send...
+2026-12-02 12:52:43,771 - DEBUG - Assigned msg_id = 7714688820723535184 to InvokeWithLayerRequest (771aeaf89510)
+2026-12-02 12:52:43,771 - DEBUG - Encrypting 1 message(s) in 80 bytes for sending
+2026-12-02 12:52:43,771 - DEBUG - Encrypted messages put in a queue to be sent
+2026-12-02 12:52:43,771 - DEBUG - Waiting for messages to send...
+2026-12-02 12:52:43,771 - DEBUG - Receiving items from the network...
+2026-12-02 12:52:43,882 - DEBUG - Handling bad salt for message 7714688820723535184
+2026-12-02 12:52:43,882 - DEBUG - 1 message(s) will be resent
+2026-12-02 12:52:43,882 - DEBUG - Receiving items from the network...
+2026-12-02 12:52:43,882 - DEBUG - Assigned msg_id = 7714688821168291692 to InvokeWithLayerRequest (771aeaf89510)
+2026-12-02 12:52:43,882 - DEBUG - Encrypting 1 message(s) in 80 bytes for sending
+2026-12-02 12:52:43,882 - DEBUG - Encrypted messages put in a queue to be sent
+2026-12-02 12:52:43,882 - DEBUG - Waiting for messages to send...
+2026-12-02 12:52:43,882 - DEBUG - Assigned msg_id = 7714688821169306400 to MsgsAck (771aeb33e9b0)
+2026-12-02 12:52:43,882 - DEBUG - Encrypting 1 message(s) in 36 bytes for sending
+2026-12-02 12:52:43,882 - DEBUG - Encrypted messages put in a queue to be sent
+2026-12-02 12:52:43,883 - DEBUG - Waiting for messages to send...
+2026-12-02 12:52:43,994 - DEBUG - Handling container
+2026-12-02 12:52:43,994 - DEBUG - Handling new session created
+2026-12-02 12:52:43,994 - DEBUG - Handling acknowledge for [7714688821168291692]
+2026-12-02 12:52:43,994 - DEBUG - Receiving items from the network...
+2026-12-02 12:52:44,002 - DEBUG - Handling RPC result for message 7714688821168291692
+2026-12-02 12:52:44,002 - DEBUG - Receiving items from the network...
+2026-12-02 12:52:44,002 - DEBUG - Assigned msg_id = 7714688821943926100 to GetUsersRequest (771aeaf89d20)
+2026-12-02 12:52:44,002 - DEBUG - Encrypting 1 message(s) in 32 bytes for sending
+2026-12-02 12:52:44,002 - DEBUG - Encrypted messages put in a queue to be sent
+2026-12-02 12:52:44,002 - DEBUG - Waiting for messages to send...
+2026-12-02 12:52:44,002 - DEBUG - Assigned msg_id = 7714688821944763428 to MsgsAck (771aeaf89f90)
+2026-12-02 12:52:44,002 - DEBUG - Encrypting 1 message(s) in 60 bytes for sending
+2026-12-02 12:52:44,003 - DEBUG - Encrypted messages put in a queue to be sent
+2026-12-02 12:52:44,003 - DEBUG - Waiting for messages to send...
+2026-12-02 12:52:44,135 - DEBUG - Handling RPC result for message 7714688821943926100
+2026-12-02 12:52:44,135 - DEBUG - Receiving items from the network...
+2026-12-02 12:52:44,135 - DEBUG - Assigned msg_id = 7714688822474528556 to MsgsAck (771aeaf89db0)
+2026-12-02 12:52:44,135 - DEBUG - Encrypting 1 message(s) in 36 bytes for sending
+2026-12-02 12:52:44,135 - DEBUG - Encrypted messages put in a queue to be sent
+2026-12-02 12:52:44,135 - DEBUG - Waiting for messages to send...
+2026-12-02 12:52:44,135 - DEBUG - Assigned msg_id = 7714688822475291496 to MsgsAck (771aeaf89990)
+2026-12-02 12:52:44,135 - DEBUG - Encrypting 1 message(s) in 36 bytes for sending
+2026-12-02 12:52:44,135 - DEBUG - Encrypted messages put in a queue to be sent
+2026-12-02 12:52:44,135 - DEBUG - Waiting for messages to send...
+2026-12-02 12:52:44,135 - DEBUG - Assigned msg_id = 7714688822476989988 to GetUsersRequest (771aeaf89c00)
+2026-12-02 12:52:44,136 - DEBUG - Encrypting 1 message(s) in 32 bytes for sending
+2026-12-02 12:52:44,136 - DEBUG - Encrypted messages put in a queue to be sent
+2026-12-02 12:52:44,136 - DEBUG - Waiting for messages to send...
+2026-12-02 12:52:44,293 - DEBUG - Handling RPC result for message 7714688822476989988
+2026-12-02 12:52:44,293 - DEBUG - Receiving items from the network...
+2026-12-02 12:52:44,293 - DEBUG - Assigned msg_id = 7714688823106458908 to MsgsAck (771aeaf89f00)
+2026-12-02 12:52:44,293 - DEBUG - Encrypting 1 message(s) in 36 bytes for sending
+2026-12-02 12:52:44,293 - DEBUG - Encrypted messages put in a queue to be sent
+2026-12-02 12:52:44,293 - DEBUG - Waiting for messages to send...
+2026-12-02 12:52:44,293 - DEBUG - Assigned msg_id = 7714688823107404000 to MsgsAck (771aeaf89b70)
+2026-12-02 12:52:44,293 - DEBUG - Encrypting 1 message(s) in 36 bytes for sending
+2026-12-02 12:52:44,293 - ERROR - Error in main loop: EOF when reading a line
